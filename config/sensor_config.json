@@ -1,0 +1,20 @@
+{
+  "interval_seconds": 10,
+  "sensors": [
+    {
+      "device_id": "sensor-dows-lake",
+      "location": "Dows Lake",
+      "ice_thickness_cm": 32
+    },
+    {
+      "device_id": "sensor-fifth-avenue",
+      "location": "Fifth Avenue",
+      "ice_thickness_cm": 29
+    },
+    {
+      "device_id": "sensor-nac",
+      "location": "NAC",
+      "ice_thickness_cm": 35
+    }
+  ]
+}
