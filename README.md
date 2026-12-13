@@ -69,3 +69,14 @@ Example:
   "externalTemperatureC": -9.5
 }
 ```
+
+## Troubleshooting
+
+- Connection errors: Check the IoT Hub device connection strings.
+- Missing packages: Run `pip install -r requirements.txt`.
+- PowerShell activation blocked: Run `Set-ExecutionPolicy -Scope Process -ExecutionPolicy RemoteSigned`.
+- IoT Hub Connectivity: Had issues connecting the Python simulator to Azure IoT Hub. Resolved by checking device connection strings and environment variables.
+- PowerShell Configuration: Encountered execution policy restrictions when activating the Python virtual environment. Resolved using a temporary process-level execution policy change.
+- Azure App Service Deployment: Initially encountered HTTP 403 and 500 errors. Resolved by configuring `web.config` and correcting application settings.
+- GitHub Actions: The deployment workflow initially failed because the project did not have a test script. Added a basic test script to `package.json`.
+
